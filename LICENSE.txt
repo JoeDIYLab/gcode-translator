@@ -1,0 +1,47 @@
+G-code Translator License
+
+Copyright (c) 2026 JoeDIYLab. All rights reserved.
+
+"The app" means G-code Translator, including its sample files. "We" means the
+copyright holder named above. By using the app, you agree to these terms.
+
+1. What you may do
+   You may install and use the app for free, for personal or business work, on
+   any number of computers. Pro features need a license key from us. A Pro key
+   is for the person or business that bought it.
+
+2. What you may not do
+   You may not:
+   - sell, resell, rent or sublicense the app or a license key
+   - share or publish a license key
+   - re-upload or redistribute the app; please share a link to our download
+     page instead
+   - bypass the license key check, or change the app to unlock Pro features
+   - reverse engineer the app, except where section 3 or the law allows it
+
+3. Open-source parts
+   The app includes open-source libraries, such as Qt and PySide6 (GNU LGPL
+   version 3). Those libraries stay under their own licenses, listed in
+   THIRD_PARTY_NOTICES.txt. Nothing here limits your rights under those
+   licenses. In particular, you may modify and replace the LGPL libraries, and
+   reverse engineer the app as needed to debug those changes.
+
+4. Your files
+   Your G-code and model files, and what you make with them, remain yours.
+
+5. No warranty
+   The app is provided "as is", without warranties of any kind, to the extent
+   the law allows. Its explanations and reports can be wrong or incomplete. You
+   are responsible for checking a file before you run it on a machine.
+
+6. Limit of liability
+   To the extent the law allows, we are not liable for any damage or loss from
+   using the app, including damage to machines, materials or property, injury,
+   or lost data or profits.
+
+7. Ending this license
+   This license ends if you break these terms. You must then stop using the app
+   and delete your copies.
+
+Some places give you rights that these terms cannot change. Those rights still
+apply to you.
