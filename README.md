@@ -58,7 +58,7 @@ Model reports show a model's size, volume and estimated weight. They check for h
 
 ![A Pro model report listing the problems found in an STL file](screenshots/model_report.png)
 
-**Pro is a one-time $14.99 upgrade. It isn't on sale yet.** A link to buy it will be added here. Once you have a key, choose **Help > Enter license key** in the app.
+**Pro is a one-time $14.99 upgrade.** To buy it, email [objetek@gmail.com](mailto:objetek@gmail.com?subject=G-code%20Translator%20Pro) and we'll reply with how to pay. After you pay, we'll email you a license key. To unlock Pro, choose **Help > Enter license key** in the app and paste the key.
 
 ## Before you run a file
 
